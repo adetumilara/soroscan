@@ -51,4 +51,6 @@ application = ProtocolTypeRouter(
 
 from soroscan.shutdown import register_shutdown_handlers  # noqa: E402
 
+import utils.transport
+import utils.session
 register_shutdown_handlers()

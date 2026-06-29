@@ -4,8 +4,8 @@
   "description": "Webhook simulator for local testing without full backend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && node server.js"
   },
   "dependencies": {
     "express": "^4.18.2",
